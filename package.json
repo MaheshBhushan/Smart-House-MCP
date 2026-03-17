@@ -1,0 +1,20 @@
+{
+  "name": "smart-house-mcp",
+  "version": "1.0.0",
+  "description": "Smart House MCP Server — universal smart home control layer",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node tests/run.js"
+  },
+  "keywords": ["mcp", "smart-home", "iot"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.3"
+  }
+}
