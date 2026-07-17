@@ -1,5 +1,7 @@
 # 🏠 Smart House MCP Server
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white)
+
 > One interface to rule them all. Natural language in, vendor-specific action out.
 
 Smart House is an [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that gives any AI assistant full control over your smart home — regardless of what brands or protocols your devices use.
